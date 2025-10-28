@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+msal
+jinja2
+aiofiles
+python-multipart
+openai
+python-dotenv
